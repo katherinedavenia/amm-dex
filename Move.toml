@@ -1,0 +1,6 @@
+[package]
+name = "amm_dex"
+edition = "2024"
+
+[addresses]
+amm_dex = "0x0"
